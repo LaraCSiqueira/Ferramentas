@@ -1,4 +1,4 @@
-<div>
+<div class="mt-5">
     <form class="row g-3" wire:submit.prevent='store' style="max-width: 700px;">
         <div class="col-12">
             <label for="nome" class="form-label">Nome</label>

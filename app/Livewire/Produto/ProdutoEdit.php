@@ -28,6 +28,26 @@ class ProdutoEdit extends Component
         $this->qntd_minima = $produto->qntd_minima;
 
     }
+
+    public function update()
+    {
+        $produto = Produto::find($this->produto_id);
+
+        if ($produto == null) {
+            session()->flash('error', 'Não encontrado');
+            return redirect()->route('produto.index');
+        }
+
+        $produto->nome = $this->nome;
+        $produto->valor = $this->valor;
+        $produto->qntd_estoque = $this->qntd_estoque;
+        $produto->qntd_minima = $this->qntd_minima;
+
+        $produto->save();
+
+        session()->flash('success', 'Atualizado!');
+        return redirect()->route('produto.index');
+    }
     
     public function render()
     {
