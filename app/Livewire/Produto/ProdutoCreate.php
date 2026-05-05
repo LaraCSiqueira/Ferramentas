@@ -21,7 +21,7 @@ class ProdutoCreate extends Component
             'qntd_minima' => $this->qntd_minima
         ]);
 
-        session()->flash('sucess', 'Cadastrado');
+        session()->flash('success', 'Cadastrado');
         return redirect()->route('produto.index');
     }
 

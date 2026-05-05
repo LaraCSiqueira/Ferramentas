@@ -37,10 +37,10 @@
                     <td>{{ $p->qntd_minima }}</td>
                     <td>
                         <a href="{{ route('produto.edit', ['id' => $p->id]) }}"
-                            class="btn btn-sm btn-info">EDITAR</a>
+                            class="btn btn-sm btn-info">Editar</a>
 
                         <button wire:click='delete({{ $p->id }})'
-                            class="btn btn-sm btn-danger">EXCLUIR</button>
+                            class="btn btn-sm btn-danger">Excluir</button>
                     </td>
                 </tr>
             @endforeach
