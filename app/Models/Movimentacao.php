@@ -11,7 +11,7 @@ class Movimentacao extends Model
 {
     use HasFactory;
 
-    protected $fillbale = [
+    protected $fillable = [
         'quantidade',
         'data_movimentacao',
         'tipo',
