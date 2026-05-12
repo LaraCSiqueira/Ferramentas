@@ -30,13 +30,13 @@ class MovimentacaoCreate extends Component
     public function store(){
         $produto = Produto::find($this->idProdutoSelecionado);
 
-        if($produto->qntd_estoque < $this->quantidade_movimentada && $this->tipo == 'saida'){
+        if($produto->qntd_estoque < $this->quantidade_movimentada && $this->tipo == 'Saida'){
             $this->addError('quantidade_movimentada', 'Quantidade em estoque insuficiente');
             return;
         }
 
         //ATUALIZAR ESTOQUE
-        if($this->tipo == "entrada"){
+        if($this->tipo == "Entrada"){
     // -> 1 MANEIRA : $produto->qntd_estoque = $produto->qntd_estoque + $this->quantidade_movimentada
     // -> 2 MANEIRA : $produto->qntd_estoque += $this->quantidade_movimentada
     // -> 3 MANEIRA 
